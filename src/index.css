@@ -1,0 +1,138 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: whitesmoke;
+  color: black;
+}
+
+
+nav {
+  background: black;
+  color: white;
+  padding: 14px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+
+a {
+  text-decoration: none;
+  margin: 0 10px;
+  color: white;
+  font-weight: 500;
+}
+
+a:hover {
+  opacity: 0.7;
+}
+
+
+button {
+  padding: 10px 14px;
+  border: none;
+  background: limegreen;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.2s ease-in-out;
+}
+
+button:hover {
+  background: green;
+  transform: translateY(-2px);
+}
+
+
+button.secondary {
+  background: royalblue;
+}
+
+button.secondary:hover {
+  background: mediumblue;
+}
+
+
+input, select {
+  padding: 10px;
+  margin: 6px;
+  border: 1px solid lightgray;
+  border-radius: 8px;
+  outline: none;
+}
+
+input:focus, select:focus {
+  border-color: limegreen;
+}
+
+
+.card {
+  background: white;
+  padding: 22px;
+  margin: 20px auto;
+  width: 380px;
+  border-radius: 14px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.1);
+  text-align: left;
+  transition: transform 0.2s ease-in-out;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+}
+
+
+.page-center {
+  text-align: center;
+  margin-top: 40px;
+}
+
+
+p {
+  line-height: 1.5;
+}
+
+/* responsiveness */
+@media (max-width: 768px) {
+  .card {
+    width: 90%;
+    margin: 15px auto;
+  }
+
+  nav {
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+  }
+
+  input, select {
+    width: 90%;
+  }
+}
+
+
+@media (max-width: 480px) {
+  .card {
+    width: 95%;
+    padding: 16px;
+  }
+
+  h2 {
+    font-size: 18px;
+  }
+
+  button {
+    width: 100%;
+  }
+
+  nav {
+    flex-direction: column;
+    font-size: 14px;
+  }
+
+  a {
+    display: block;
+    margin: 5px 0;
+  }
+}
